@@ -1,0 +1,21 @@
+{
+  "marca": "Fundación Misericordia — Bajos de Mena",
+  "presupuesto_total": 2586080000,
+  "etapas": [
+    { "num": 1, "terreno": 5700, "construccion": 735 },
+    { "num": 2, "terreno": 2000, "construccion": 360 },
+    { "num": 3, "terreno": 5642, "construccion": 845 },
+    { "num": 4, "terreno": 4880, "construccion": 716 }
+  ],
+  "desglose": [
+    { "concepto": "Saneamiento del terreno", "monto": 780000000 },
+    { "concepto": "Construcción total proyectada", "monto": 1806080000 }
+  ],
+  "costos_criticos": {
+    "gestion_residuos": 57400000,
+    "saneamiento_etapa1": 303140000,
+    "edificio_contenedores": 500000000,
+    "iglesia_etapa2": 600000000,
+    "subtotal_etapas_1_2": 1500000000
+  }
+}

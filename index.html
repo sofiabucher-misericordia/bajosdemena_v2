@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fundación Misericordia — Presentaciones</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="shared/css/base.css" />
+  <style>
+    body { background: #080808; }
+    .landing {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 5rem 2rem;
+      text-align: center;
+    }
+    .landing__logo { width: 80px; margin: 0 auto 2.5rem; animation: fadeDown 0.8s var(--ease-out) both; }
+    .landing__label { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--color-primary); margin-bottom: 1rem; animation: fadeDown 0.8s 0.2s var(--ease-out) both; }
+    .landing__title { font-family: var(--font-display); font-size: clamp(2.5rem, 6vw, 5rem); font-weight: 900; line-height: 1; margin-bottom: 1.5rem; animation: fadeUp 0.8s 0.3s var(--ease-out) both; }
+    .landing__sub { font-size: 1rem; color: var(--color-text-muted); margin-bottom: 4rem; animation: fadeUp 0.8s 0.4s var(--ease-out) both; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 380px)); gap: 1.5rem; justify-content: center; animation: fadeUp 0.8s 0.5s var(--ease-out) both; }
+    .pres-card {
+      border: 1px solid var(--color-border);
+      background: var(--color-surface);
+      padding: 2.5rem 2rem;
+      text-align: left;
+      transition: border-color 0.3s, transform 0.3s var(--ease-out);
+      text-decoration: none;
+      display: block;
+    }
+    .pres-card:hover { border-color: var(--color-primary); transform: translateY(-6px); }
+    .pres-card .tag { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-primary); margin-bottom: 1rem; }
+    .pres-card h2 { font-family: var(--font-display); font-size: 1.8rem; font-weight: 700; line-height: 1.1; margin-bottom: 1rem; }
+    .pres-card p { font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin-bottom: 1.5rem; }
+    .pres-card .arrow { color: var(--color-primary); font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.1em; }
+  </style>
+</head>
+<body>
+  <div class="landing">
+    <img class="landing__logo" src="brands/bajos-de-mena/assets/logo.png" alt="Misericordia" />
+    <p class="landing__label">Fundación Misericordia</p>
+    <h1 class="landing__title">Presentaciones</h1>
+    <p class="landing__sub">Selecciona un proyecto para comenzar.</p>
+    <div class="cards">
+      <a class="pres-card" href="brands/bajos-de-mena/">
+        <p class="tag">Proyecto · 2025</p>
+        <h2>Bajos de Mena</h2>
+        <p>Centro de misión en el sector de mayor vulnerabilidad social de Chile. Dignidad, comunidad y esperanza.</p>
+        <span class="arrow">Ver presentación →</span>
+      </a>
+    </div>
+  </div>
+</body>
+</html>

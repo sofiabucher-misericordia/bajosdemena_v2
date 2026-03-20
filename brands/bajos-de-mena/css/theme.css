@@ -1,0 +1,429 @@
+/* ========================================
+   THEME.CSS — Misericordia / Bajos de Mena
+   ======================================== */
+
+:root {
+  --color-primary: #F5C800;
+  --color-primary-dark: #C9A200;
+  --color-primary-light: #FFE566;
+  --color-bg: #080808;
+  --color-bg-2: #0F0F0F;
+  --color-bg-3: #141414;
+  --color-surface: #1C1C1C;
+  --color-surface-2: #222222;
+  --color-border: rgba(245, 200, 0, 0.12);
+  --color-border-hover: rgba(245, 200, 0, 0.45);
+  --color-text: #F2EFE6;
+  --color-text-muted: rgba(242, 239, 230, 0.58);
+  --color-text-dim: rgba(242, 239, 230, 0.28);
+}
+
+/* ---- HERO ---- */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: var(--color-bg);
+  position: relative;
+  overflow: hidden;
+  padding: 0 1.5rem;
+}
+
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 0%, rgba(245,200,0,0.08) 0%, transparent 65%),
+    radial-gradient(ellipse 40% 30% at 80% 80%, rgba(245,200,0,0.04) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.hero__grid-lines {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(245,200,0,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245,200,0,0.03) 1px, transparent 1px);
+  background-size: 80px 80px;
+  pointer-events: none;
+}
+
+.hero__content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+}
+
+.hero__logo {
+  width: 80px;
+  height: auto;
+  margin: 0 auto 2.5rem;
+  opacity: 0;
+  animation: fadeDown 0.8s 0.2s var(--ease-out) forwards;
+}
+
+.hero__eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: 1.5rem;
+  opacity: 0;
+  animation: fadeDown 0.8s 0.4s var(--ease-out) forwards;
+}
+
+.hero__title {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 9vw, 9rem);
+  font-weight: 900;
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.5rem;
+  opacity: 0;
+  animation: fadeUp 0.9s 0.5s var(--ease-out) forwards;
+}
+
+.hero__title .line-accent {
+  display: block;
+  color: var(--color-primary);
+  -webkit-text-stroke: 0px;
+}
+.hero__title .line-outline {
+  display: block;
+  -webkit-text-stroke: 1.5px rgba(245,200,0,0.4);
+  color: transparent;
+}
+
+.hero__subtitle {
+  font-size: clamp(1rem, 2vw, 1.3rem);
+  color: var(--color-text-muted);
+  max-width: 540px;
+  margin: 0 auto 3rem;
+  line-height: 1.65;
+  opacity: 0;
+  animation: fadeUp 0.8s 0.7s var(--ease-out) forwards;
+}
+
+.hero__scroll-hint {
+  position: absolute;
+  bottom: 2.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-text-dim);
+  opacity: 0;
+  animation: fadeUp 0.8s 1.2s var(--ease-out) forwards;
+}
+.hero__scroll-hint::after {
+  content: '';
+  display: block;
+  width: 1px;
+  height: 50px;
+  background: linear-gradient(to bottom, var(--color-primary), transparent);
+  animation: scrollLine 1.5s 1.5s ease infinite;
+}
+
+/* ---- QUIENES SOMOS ---- */
+.quienes-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: center;
+}
+.quienes-img-wrap {
+  position: relative;
+}
+.quienes-img-wrap img {
+  width: 100%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  filter: brightness(0.9);
+}
+.quienes-img-wrap::before {
+  content: '';
+  position: absolute;
+  inset: -12px -12px auto auto;
+  width: 60%;
+  height: 60%;
+  border-top: 2px solid var(--color-primary);
+  border-right: 2px solid var(--color-primary);
+  z-index: 1;
+  pointer-events: none;
+}
+.quienes-img-wrap::after {
+  content: '';
+  position: absolute;
+  inset: auto auto -12px -12px;
+  width: 40%;
+  height: 40%;
+  border-bottom: 2px solid var(--color-primary);
+  border-left: 2px solid var(--color-primary);
+  z-index: 1;
+  pointer-events: none;
+}
+.quienes-text .label { margin-bottom: 1rem; }
+
+/* ---- BAJOS DE MENA ---- */
+.bajos-intro {
+  max-width: 700px;
+  margin-bottom: 4rem;
+}
+.bajos-gallery {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  grid-template-rows: auto;
+  gap: 0.5rem;
+}
+.bajos-gallery .gallery-item:first-child {
+  grid-row: 1 / 3;
+}
+.bajos-gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  aspect-ratio: unset;
+  min-height: 240px;
+}
+.bajos-hito {
+  margin-top: 3.5rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--color-border);
+}
+.bajos-hito-item {
+  background: var(--color-surface);
+  padding: 2rem;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.3s;
+}
+.bajos-hito-item:hover { border-bottom-color: var(--color-primary); }
+.bajos-hito-item .icon {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+/* ---- PLAN MAESTRO ---- */
+.plan-maestro {
+  background: var(--color-bg-3);
+}
+.etapas-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+.etapa-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  padding: 2rem 2.5rem;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.3s, transform 0.3s var(--ease-out);
+}
+.etapa-card:hover {
+  border-color: var(--color-border-hover);
+  transform: translateY(-6px);
+}
+.etapa-card .etapa-num {
+  font-family: var(--font-display);
+  font-size: 5rem;
+  font-weight: 900;
+  color: rgba(245,200,0,0.08);
+  position: absolute;
+  right: 1.5rem;
+  top: -0.5rem;
+  line-height: 1;
+  pointer-events: none;
+}
+.etapa-card h3 {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+}
+.etapa-stat {
+  margin-top: 0.75rem;
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+.etapa-stat .val {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+.etapa-stat .unit {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+.etapa-img-thumb {
+  margin-top: 1.5rem;
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  filter: brightness(0.8);
+  transition: filter 0.4s;
+}
+.etapa-card:hover .etapa-img-thumb { filter: brightness(1); }
+
+/* ---- PRESUPUESTO / COSTOS ---- */
+.presupuesto-section { background: var(--color-bg-2); }
+.presupuesto-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: start;
+  margin-bottom: 4rem;
+}
+.total-highlight {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 5vw, 5rem);
+  font-weight: 900;
+  color: var(--color-primary);
+  line-height: 1;
+  margin: 1rem 0;
+}
+.budget-breakdown {
+  display: grid;
+  gap: 1rem;
+}
+.budget-item {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--color-surface);
+  border-left: 3px solid var(--color-primary);
+}
+.budget-item-label { flex: 1; font-size: 0.9rem; color: var(--color-text-muted); }
+.budget-item-value {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  color: var(--color-text);
+  font-weight: 500;
+}
+.subtotal-cta {
+  margin-top: 3rem;
+  padding: 2.5rem;
+  border: 1px solid var(--color-primary);
+  background: rgba(245,200,0,0.04);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.subtotal-cta .cta-label {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  max-width: 380px;
+}
+.subtotal-cta .cta-amount {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 900;
+  color: var(--color-primary);
+  white-space: nowrap;
+}
+
+/* ---- VIDEO SECTION ---- */
+.video-section {
+  background: #000;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 0;
+}
+.video-section .video-wrapper {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ---- CIERRE ---- */
+.cierre {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: var(--color-bg);
+  position: relative;
+  overflow: hidden;
+}
+.cierre__bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 60% at 50% 50%, rgba(245,200,0,0.07) 0%, transparent 65%);
+  pointer-events: none;
+}
+.cierre__content { position: relative; z-index: 2; max-width: 700px; padding: 2rem; }
+.cierre__logo { width: 100px; margin: 0 auto 3rem; }
+.cierre__quote {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 4vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 2rem;
+}
+
+/* ---- ANIMATIONS ---- */
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes scrollLine {
+  0%, 100% { opacity: 0; transform: scaleY(0); transform-origin: top; }
+  50% { opacity: 1; transform: scaleY(1); }
+}
+
+/* data-reveal */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+}
+[data-reveal].revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+[data-reveal-delay="1"] { transition-delay: 0.1s; }
+[data-reveal-delay="2"] { transition-delay: 0.2s; }
+[data-reveal-delay="3"] { transition-delay: 0.3s; }
+[data-reveal-delay="4"] { transition-delay: 0.4s; }
+[data-reveal-delay="5"] { transition-delay: 0.5s; }
+
+/* Responsive overrides */
+@media (max-width: 900px) {
+  .quienes-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .etapas-grid { grid-template-columns: 1fr; }
+  .bajos-gallery { grid-template-columns: 1fr 1fr; }
+  .bajos-gallery .gallery-item:first-child { grid-row: auto; }
+  .bajos-hito { grid-template-columns: 1fr; }
+  .presupuesto-header { grid-template-columns: 1fr; gap: 2rem; }
+}
+
+@media (max-width: 600px) {
+  .bajos-gallery { grid-template-columns: 1fr; }
+  .hero__title { font-size: clamp(2.5rem, 13vw, 6rem); }
+}

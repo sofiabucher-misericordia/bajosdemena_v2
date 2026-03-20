@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyecto Bajos de Mena — Fundación Misericordia</title>
+  <meta name="description" content="Centro de misión en Bajos de Mena. Una inversión en dignidad, comunidad y esperanza." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Base styles -->
+  <link rel="stylesheet" href="../../shared/css/base.css" />
+  <link rel="stylesheet" href="css/theme.css" />
+
+  <!-- CDN Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js" defer></script>
+</head>
+<body>
+
+  <!-- Progress Bar -->
+  <div class="progress-bar" role="progressbar" aria-label="Progreso de lectura"></div>
+
+  <!-- Navigation -->
+  <nav class="site-nav" aria-label="Navegación principal">
+    <a class="nav-logo" href="#hero" aria-label="Inicio">
+      <img src="assets/logo.png" alt="Fundación Misericordia" />
+    </a>
+    <ul class="nav-links">
+      <li><a href="#quienes">Quiénes somos</a></li>
+      <li><a href="#bajos">Bajos de Mena</a></li>
+      <li><a href="#proyecto">El Proyecto</a></li>
+      <li><a href="#presupuesto">Presupuesto</a></li>
+      <li><a href="#vision">Visión</a></li>
+    </ul>
+  </nav>
+
+  <!-- ================================================
+       I. HERO
+  ================================================= -->
+  <section id="hero" class="hero" aria-label="Portada">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__grid-lines" aria-hidden="true"></div>
+    <div class="hero__content">
+      <img class="hero__logo" src="assets/logo.png" alt="Misericordia" />
+      <p class="hero__eyebrow">Fundación Misericordia · 2025</p>
+      <h1 class="hero__title">
+        <span class="line-outline">Bajos</span>
+        <span class="line-accent">de Mena</span>
+      </h1>
+      <p class="hero__subtitle">
+        Un nuevo lugar de misión en el corazón del sector más vulnerable de Chile.
+        Un espacio de dignidad, comunidad y esperanza que aún no existe.
+      </p>
+    </div>
+    <div class="hero__scroll-hint" aria-hidden="true">Descubrir</div>
+  </section>
+
+  <!-- ================================================
+       II. QUIÉNES SOMOS
+  ================================================= -->
+  <section id="quienes" class="section section--mid" aria-labelledby="quienes-title">
+    <div class="container">
+      <div class="quienes-grid">
+
+        <div class="quienes-img-wrap">
+          <img src="assets/bajosdemena1.jpg" alt="Equipo misionero en Bajos de Mena" loading="lazy" />
+        </div>
+
+        <div class="quienes-text">
+          <span class="label">I. Quiénes somos</span>
+          <h2 class="display-lg section-heading-sticky" id="quienes-title">
+            Sembramos vida<br/><span class="accent">donde más se necesita.</span>
+          </h2>
+          <div class="divider"></div>
+          <p class="body-lg" data-reveal>
+            La Fundación Misericordia es una organización de misión católica con presencia
+            en múltiples territorios de Chile. Nos arraigamos en los barrios más olvidados
+            para construir comunidad desde adentro: con los vecinos, para los vecinos.
+          </p>
+          <br/>
+          <p class="body-md" data-reveal data-reveal-delay="2">
+            Nuestro modelo de misión combina presencia continua, servicios concretos y
+            acompañamiento espiritual. No llegamos con soluciones externas: vivimos en el
+            barrio, conocemos sus familias y construimos con ellas un futuro digno.
+          </p>
+          <br/>
+          <div class="kpi-grid" style="margin-top:2.5rem;" data-reveal data-reveal-delay="3">
+            <div class="kpi-card">
+              <span class="kpi-value" data-counter="12" data-suffix="+ años">—</span>
+              <span class="kpi-label">de presencia misionera</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-value" data-counter="8" data-suffix=" barrios">—</span>
+              <span class="kpi-label">con centros activos</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       III. BAJOS DE MENA: UN NUEVO LUGAR DE MISIÓN
+  ================================================= -->
+  <section id="bajos" class="section section--dark" aria-labelledby="bajos-title">
+    <div class="container">
+
+      <div class="bajos-intro" data-reveal>
+        <span class="label">II. Bajos de Mena</span>
+        <h2 class="display-lg section-heading-sticky" id="bajos-title">
+          El sector de mayor<br/><span class="accent">vulnerabilidad social</span><br/>de Chile.
+        </h2>
+        <div class="divider"></div>
+        <p class="body-lg">
+          Bajos de Mena concentra una de las densidades más altas de pobreza en el país,
+          con ausencia casi total de infraestructura comunitaria, servicios de bienestar
+          y espacios de encuentro. Es un barrio que espera ser visto.
+        </p>
+      </div>
+
+      <!-- Gallery -->
+      <div class="bajos-gallery" data-reveal data-reveal-delay="2">
+        <div class="gallery-item">
+          <img src="assets/bajosdemena2.jpg" alt="Comunidad reunida en Bajos de Mena" loading="lazy" class="gallery-img" style="aspect-ratio:unset;height:100%;min-height:340px;" />
+        </div>
+        <div class="gallery-item">
+          <img src="assets/bajosdemena1.jpg" alt="Equipo misionero" loading="lazy" class="gallery-img" />
+        </div>
+        <div class="gallery-item">
+          <img src="assets/bajosdemena3.jpg" alt="Familias del barrio" loading="lazy" class="gallery-img" />
+        </div>
+      </div>
+
+      <!-- Hitos -->
+      <div class="bajos-hito" data-reveal data-reveal-delay="3">
+        <div class="bajos-hito-item">
+          <div class="icon">🏡</div>
+          <h3 class="display-md" style="font-size:1.1rem;margin-bottom:0.5rem;">Ya estamos ahí</h3>
+          <p class="body-md">Misioneros residentes en el barrio desde hace <strong style="color:var(--color-primary)">más de un año</strong>, construyendo relaciones de confianza con la comunidad.</p>
+        </div>
+        <div class="bajos-hito-item">
+          <div class="icon">🌱</div>
+          <h3 class="display-md" style="font-size:1.1rem;margin-bottom:0.5rem;">Iniciativas en marcha</h3>
+          <p class="body-md">Las primeras actividades comunitarias ya están activas: encuentros familiares, acompañamiento y celebraciones en el terreno.</p>
+        </div>
+        <div class="bajos-hito-item">
+          <div class="icon">✝️</div>
+          <h3 class="display-md" style="font-size:1.1rem;margin-bottom:0.5rem;">Un espacio que no existe</h3>
+          <p class="body-md">El barrio no cuenta con ningún centro de encuentro, servicio social ni lugar de espiritualidad. Este proyecto lo creará.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================================================
+       IV. PLAN MAESTRO (4 ETAPAS)
+  ================================================= -->
+  <section id="proyecto" class="section plan-maestro" aria-labelledby="plan-title">
+    <div class="container">
+
+      <div data-reveal>
+        <span class="label">III. Visión General del Proyecto</span>
+        <h2 class="display-lg section-heading-sticky" id="plan-title">
+          Plan Maestro:<br/><span class="accent">Cuatro Etapas.</span>
+        </h2>
+        <div class="divider"></div>
+        <p class="body-lg" style="max-width:620px;">
+          El centro de misión se construirá en cuatro etapas sobre un total de
+          <strong style="color:var(--color-text)">18.222 m²</strong> de terreno,
+          con <strong style="color:var(--color-text)">2.656 m²</strong> de
+          metros construidos proyectados.
+        </p>
+      </div>
+
+      <!-- Programa completo -->
+      <div style="margin:3rem 0 2rem;" data-reveal data-reveal-delay="2">
+        <img src="assets/programa.jpg" alt="Programa completo Bajos de Mena" loading="lazy"
+          style="width:100%;max-width:900px;border:1px solid var(--color-border);display:block;margin:0 auto;" />
+      </div>
+
+      <!-- Etapas Grid -->
+      <div class="etapas-grid">
+
+        <div class="etapa-card">
+          <span class="etapa-num">1</span>
+          <h3>Etapa 1</h3>
+          <p class="body-md">Primera intervención y saneamiento. Corazón del proyecto.</p>
+          <div class="etapa-stat">
+            <span class="val">5.700</span>
+            <span class="unit">m² terreno</span>
+          </div>
+          <div class="etapa-stat">
+            <span class="val" style="color:var(--color-primary)">735</span>
+            <span class="unit">m² construidos proyectados</span>
+          </div>
+          <img src="assets/etapa01.jpg" alt="Etapa 1" class="etapa-img-thumb" loading="lazy" />
+        </div>
+
+        <div class="etapa-card">
+          <span class="etapa-num">2</span>
+          <h3>Etapa 2</h3>
+          <p class="body-md">Iglesia y espacio comunitario principal.</p>
+          <div class="etapa-stat">
+            <span class="val">2.000</span>
+            <span class="unit">m² terreno</span>
+          </div>
+          <div class="etapa-stat">
+            <span class="val" style="color:var(--color-primary)">360</span>
+            <span class="unit">m² construidos proyectados</span>
+          </div>
+          <img src="assets/etapa02.jpg" alt="Etapa 2" class="etapa-img-thumb" loading="lazy" />
+        </div>
+
+        <div class="etapa-card">
+          <span class="etapa-num">3</span>
+          <h3>Etapa 3</h3>
+          <p class="body-md">Educación, deporte y equipamiento social.</p>
+          <div class="etapa-stat">
+            <span class="val">5.642</span>
+            <span class="unit">m² terreno</span>
+          </div>
+          <div class="etapa-stat">
+            <span class="val" style="color:var(--color-primary)">845</span>
+            <span class="unit">m² construidos proyectados</span>
+          </div>
+          <img src="assets/etapa03.jpg" alt="Etapa 3" class="etapa-img-thumb" loading="lazy" />
+        </div>
+
+        <div class="etapa-card">
+          <span class="etapa-num">4</span>
+          <h3>Etapa 4</h3>
+          <p class="body-md">Hogar, huerta comunitaria y áreas verdes.</p>
+          <div class="etapa-stat">
+            <span class="val">4.880</span>
+            <span class="unit">m² terreno</span>
+          </div>
+          <div class="etapa-stat">
+            <span class="val" style="color:var(--color-primary)">716</span>
+            <span class="unit">m² construidos proyectados</span>
+          </div>
+          <img src="assets/etapa04.jpg" alt="Etapa 4" class="etapa-img-thumb" loading="lazy" />
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       V. PRESUPUESTO
+  ================================================= -->
+  <section id="presupuesto" class="section presupuesto-section" aria-labelledby="presupuesto-title">
+    <div class="container">
+
+      <span class="label" data-reveal>IV. Análisis de Costos</span>
+
+      <div class="presupuesto-header">
+        <div data-reveal>
+          <h2 class="display-lg section-heading-sticky" id="presupuesto-title">
+            Inversión<br/><span class="accent">total estimada.</span>
+          </h2>
+          <div class="divider"></div>
+          <p class="body-md">El presupuesto total contempla saneamiento del terreno y construcción en cuatro etapas.</p>
+          <div class="total-highlight" data-counter="2586" data-prefix="$" data-suffix="M">—</div>
+          <p class="body-md" style="color:var(--color-text-dim);font-size:0.8rem;">CLP · Estimado total del proyecto</p>
+        </div>
+
+        <div data-reveal data-reveal-delay="2">
+          <div class="budget-breakdown">
+            <div class="budget-item">
+              <span class="budget-item-label">Saneamiento del terreno</span>
+              <span class="budget-item-value">$780.000.000</span>
+            </div>
+            <div class="budget-item">
+              <span class="budget-item-label">Construcción total proyectada</span>
+              <span class="budget-item-value">$1.806.080.000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KPIs críticos -->
+      <div class="kpi-grid" data-reveal>
+        <div class="kpi-card">
+          <span class="kpi-value" data-counter="10000" data-suffix=" ton">—</span>
+          <span class="kpi-label">Residuos a gestionar</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-value" data-counter="14000" data-suffix=" m³">—</span>
+          <span class="kpi-label">Volumen de tierra a mover</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-value" data-counter="303" data-prefix="$" data-suffix="M">—</span>
+          <span class="kpi-label">Saneamiento Etapa 1</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-value" data-counter="500" data-prefix="$" data-suffix="M">—</span>
+          <span class="kpi-label">Edificio de Contenedores</span>
+        </div>
+      </div>
+
+      <!-- Detalle saneamiento -->
+      <div style="margin-top:3rem;" data-reveal data-reveal-delay="2">
+        <h3 class="display-md" style="font-size:1.3rem;margin-bottom:1.5rem;">
+          Detalle Saneamiento Etapa 1
+          <span style="font-size:0.85rem;color:var(--color-text-dim);font-weight:400;margin-left:1rem;">(incluye 20% imprevistos)</span>
+        </h3>
+        <table class="budget-table">
+          <thead>
+            <tr>
+              <th>Concepto</th>
+              <th>UF</th>
+              <th>CLP (aprox.)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Cierre perimetral</td>
+              <td>1.200 UF</td>
+              <td>~$43.200.000</td>
+            </tr>
+            <tr>
+              <td>Excavación</td>
+              <td>2.500 UF</td>
+              <td>~$90.000.000</td>
+            </tr>
+            <tr>
+              <td>Traslado de tierra donada</td>
+              <td>1.200 UF</td>
+              <td>~$43.200.000</td>
+            </tr>
+            <tr>
+              <td>Compactación</td>
+              <td>200 UF</td>
+              <td>~$7.200.000</td>
+            </tr>
+            <tr>
+              <td>Gestión de residuos (10.000 ton / 14.000 m³)</td>
+              <td>—</td>
+              <td>$57.400.000</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr class="total">
+              <td><strong>Total Saneamiento Etapa 1</strong></td>
+              <td></td>
+              <td><strong>$303.140.000</strong></td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+
+      <!-- Referencia construcción -->
+      <div style="margin-top:2.5rem;" data-reveal data-reveal-delay="3">
+        <h3 class="display-md" style="font-size:1.3rem;margin-bottom:1.5rem;">
+          Referencia de Construcción <span style="color:var(--color-text-muted);font-size:0.9rem;font-weight:400">— Estándar Proyecto "La Pincoya"</span>
+        </h3>
+        <div class="budget-breakdown">
+          <div class="budget-item">
+            <span class="budget-item-label">Edificio de Contenedores (Etapa 1) · aprox. 17 UF/m²</span>
+            <span class="budget-item-value">$500.000.000</span>
+          </div>
+          <div class="budget-item">
+            <span class="budget-item-label">Iglesia — 240 asientos (Etapa 2)</span>
+            <span class="budget-item-value">$600.000.000</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gráfico Chart.js -->
+      <div style="margin-top:3rem;" data-reveal>
+        <h3 class="display-md" style="font-size:1.2rem;margin-bottom:1.5rem;color:var(--color-text-muted);">
+          Distribución de inversión por componente
+        </h3>
+        <div style="height:300px;background:var(--color-surface);padding:1.5rem;border:1px solid var(--color-border);">
+          <canvas id="chartPresupuesto"></canvas>
+        </div>
+      </div>
+
+      <!-- Subtotal crítico -->
+      <div class="subtotal-cta">
+        <div>
+          <p class="label" style="margin-bottom:0.5rem;">Inversión crítica — Etapas 1 y 2</p>
+          <p class="cta-label">
+            Para concluir las fases 1 y 2 del proyecto —saneamiento completo, edificio de
+            contenedores e iglesia— se requiere una inversión total de:
+          </p>
+        </div>
+        <div>
+          <span class="cta-amount" data-counter="1500" data-prefix="$" data-suffix="M">—</span>
+          <p style="font-size:0.75rem;color:var(--color-text-dim);margin-top:0.25rem;">CLP · Etapas 1 + 2</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================================================
+       VI. VIDEO
+  ================================================= -->
+  <section id="vision" class="video-section" aria-label="Video institucional">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:2rem;">
+        <span class="label">V. El proyecto en imágenes</span>
+        <h2 class="display-md" data-reveal>Así imaginamos<br/><span class="accent">Bajos de Mena.</span></h2>
+      </div>
+      <div class="video-wrapper" data-reveal data-reveal-delay="2">
+        <video
+          src="assets/proyecto.mp4"
+          data-autoplay
+          muted
+          loop
+          playsinline
+          controls
+          preload="metadata"
+          aria-label="Video del proyecto Bajos de Mena"
+        ></video>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       VII. CIERRE
+  ================================================= -->
+  <section id="cierre" class="cierre" aria-label="Cierre de presentación">
+    <div class="cierre__bg" aria-hidden="true"></div>
+    <div class="cierre__content">
+      <img class="cierre__logo" src="assets/logo.png" alt="Fundación Misericordia" />
+      <blockquote class="cierre__quote">
+        "Donde el mundo termina,<br/>
+        <span class="accent">nosotros empezamos."</span>
+      </blockquote>
+      <p class="body-md" style="margin-bottom:3rem;">
+        Bajos de Mena espera. La Fundación Misericordia ya está ahí.
+        Con tu apoyo, construiremos el espacio que este barrio merece.
+      </p>
+      <p style="font-family:var(--font-mono);font-size:0.7rem;letter-spacing:0.15em;color:var(--color-text-dim);text-transform:uppercase;">
+        Fundación Misericordia · Chile · 2025
+      </p>
+    </div>
+  </section>
+
+  <!-- Scripts -->
+  <script src="../../shared/js/core.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
